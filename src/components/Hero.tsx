@@ -34,7 +34,7 @@ export function Hero() {
             >
               GitHub
             </a>
-            <a href="/resume.pdf?v=4168de9" target="_blank" rel="noreferrer" className="btn-secondary">
+            <a href="/resume.pdf?v=b61456d" target="_blank" rel="noreferrer" className="btn-secondary">
               Resume
             </a>
           </div>

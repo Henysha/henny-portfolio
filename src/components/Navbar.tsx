@@ -62,7 +62,7 @@ export function Navbar() {
             GitHub
           </a>
           <a
-            href="/resume.pdf?v=4168de9"
+            href="/resume.pdf?v=b61456d"
             target="_blank"
             rel="noreferrer"
             className="btn-primary hidden py-2 text-sm sm:inline-flex"
@@ -112,7 +112,7 @@ export function Navbar() {
             >
               GitHub
             </a>
-            <a href="/resume.pdf?v=4168de9" target="_blank" rel="noreferrer" className="btn-primary py-2.5 text-sm">
+            <a href="/resume.pdf?v=b61456d" target="_blank" rel="noreferrer" className="btn-primary py-2.5 text-sm">
               Resume
             </a>
           </div>
